@@ -1,6 +1,6 @@
 [![version](https://img.shields.io/github/v/release/NeeRgY/TitanReset)](https://github.com/NeeRgY/TitanReset/releases) 
 [![last commit](https://img.shields.io/github/last-commit/NeeRgY/TitanReset)](https://github.com/NeeRgY/TitanReset) 
-[![Curseforge](https://img.shields.io/curseforge/dt/1618060?label=CurseForge&color=F16436)](https://www.curseforge.com/wow/addons/titan-panel-reset)  
+[![Curseforge](https://img.shields.io/curseforge/dt/1618060?label=CurseForge&color=F16436)](https://www.curseforge.com/wow/addons/titan-panel-reset/preview)  
 
 
 # TitanReset
