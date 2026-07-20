@@ -1,0 +1,36 @@
+local _, ns = ...
+local L = ns.L
+if GetLocale() ~= "deDE" then return end
+
+L["ADDON_TITLE"] = "Titan Panel [Reset]"
+L["PLUGIN_NAME"] = "Reset"
+L["DAILY"] = "Täglich"
+L["WEEKLY"] = "Wöchentlich"
+L["DAILY_RESET"] = "Täglicher Reset"
+L["WEEKLY_RESET"] = "Wöchentlicher Reset"
+L["AT"] = "am"
+L["AND"] = "und"
+L["DAY"] = "Tag"
+L["DAYS"] = "Tage"
+L["HOUR"] = "Stunde"
+L["HOURS"] = "Stunden"
+L["MINUTE"] = "Minute"
+L["MINUTES"] = "Minuten"
+L["SECOND"] = "Sekunde"
+L["SECONDS"] = "Sekunden"
+L["SHOW_DAILY"] = "Täglichen Reset in der Leiste anzeigen"
+L["SHOW_WEEKLY"] = "Wöchentlichen Reset in der Leiste anzeigen"
+L["SHOW_ABSOLUTE"] = "Genaue Reset-Zeit im Tooltip anzeigen"
+L["SHOW_REGION"] = "Realm-Region im Tooltip anzeigen"
+L["REGION"] = "Region"
+L["REGION_US"] = "Amerika / Ozeanien"
+L["REGION_EU"] = "Europa"
+L["REGION_KR"] = "Korea"
+L["REGION_TW"] = "Taiwan"
+L["REGION_CN"] = "China"
+L["HINT_REGION"] = "Die Reset-Zeiten basieren auf deiner Battle.net-Region und gelten für Classic, TBC und Retail."
+L["WEEKDAYS"] = { "So", "Mo", "Di", "Mi", "Do", "Fr", "Sa" }
+L["MONTHS"] = { "Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez" }
+-- Di 21.07., 15:00 — month passed as zero-padded number via special German format using month index
+L["DATETIME_FORMAT"] = "%s %02d.%02d., %02d:%02d"
+L["DATETIME_USE_MONTH_NUMBER"] = true

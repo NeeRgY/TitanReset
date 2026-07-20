@@ -1,0 +1,35 @@
+local _, ns = ...
+local L = ns.L
+local locale = GetLocale()
+if locale ~= "esES" and locale ~= "esMX" then return end
+
+L["ADDON_TITLE"] = "Titan Panel [Reset]"
+L["PLUGIN_NAME"] = "Reinicio"
+L["DAILY"] = "Diario"
+L["WEEKLY"] = "Semanal"
+L["DAILY_RESET"] = "Reinicio diario"
+L["WEEKLY_RESET"] = "Reinicio semanal"
+L["AT"] = "el"
+L["AND"] = "y"
+L["DAY"] = "día"
+L["DAYS"] = "días"
+L["HOUR"] = "hora"
+L["HOURS"] = "horas"
+L["MINUTE"] = "minuto"
+L["MINUTES"] = "minutos"
+L["SECOND"] = "segundo"
+L["SECONDS"] = "segundos"
+L["SHOW_DAILY"] = "Mostrar reinicio diario en la barra"
+L["SHOW_WEEKLY"] = "Mostrar reinicio semanal en la barra"
+L["SHOW_ABSOLUTE"] = "Mostrar la hora exacta del reinicio en el tooltip"
+L["SHOW_REGION"] = "Mostrar la región del reino en el tooltip"
+L["REGION"] = "Región"
+L["REGION_US"] = "Américas / Oceanía"
+L["REGION_EU"] = "Europa"
+L["REGION_KR"] = "Corea"
+L["REGION_TW"] = "Taiwán"
+L["REGION_CN"] = "China"
+L["HINT_REGION"] = "Los reinicios se basan en tu región de Battle.net y coinciden en Classic, TBC y Retail."
+L["WEEKDAYS"] = { "dom.", "lun.", "mar.", "mié.", "jue.", "vie.", "sáb." }
+L["MONTHS"] = { "ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sep.", "oct.", "nov.", "dic." }
+L["DATETIME_FORMAT"] = "%s %d %s, %02d:%02d"

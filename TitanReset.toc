@@ -1,0 +1,23 @@
+## Interface: 11508, 20505, 20506, 120007, 120100
+## Title: Titan Panel |cff69ccf0[Reset]|r |cff00aa001.0.0|r
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## Notes: Titan Panel [Reset] - Shows daily and weekly reset timers for your realm region.
+## Notes-deDE: Titan Panel [Reset] - Zeigt tägliche und wöchentliche Reset-Timer für deine Realm-Region.
+## Notes-frFR: Titan Panel [Reset] - Affiche les minuteries de reset quotidien et hebdomadaire pour votre région.
+## Notes-esES: Titan Panel [Reset] - Muestra temporizadores de reinicio diario y semanal de tu región.
+## Notes-esMX: Titan Panel [Reset] - Muestra temporizadores de reinicio diario y semanal de tu región.
+## Notes-ruRU: Titan Panel [Reset] - Показывает таймеры ежедневного и еженедельного сброса для вашего региона.
+## Author: NeRgY
+## Dependencies: Titan
+
+Libs\ElioteDropDownMenu-1.0\ElioteDropDownMenu-1.0.lua
+Libs\Elib-4.0\Elib-4.0.lua
+
+Locales\enUS.lua
+Locales\deDE.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\ruRU.lua
+
+TitanReset.lua
