@@ -1,6 +1,6 @@
-## Interface: 11508, 20505, 20506, 120007, 120100
-## Title: Titan Panel |cff69ccf0[Reset]|r |cff00aa001.0.0|r
-## Version: 1.0.0
+## Interface: 11509, 20505, 20506, 120007, 120100
+## Title: Titan Panel |cff69ccf0[Reset]|r |cff00aa001.0.1|r
+## Version: 1.0.1
 ## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
 ## Notes: Titan Panel [Reset] - Shows daily and weekly reset timers for your realm region.
 ## Notes-deDE: Titan Panel [Reset] - Zeigt tägliche und wöchentliche Reset-Timer für deine Realm-Region.

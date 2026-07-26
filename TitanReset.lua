@@ -4,7 +4,7 @@ local ADDON_NAME, ns = ...
 local L = ns.L
 
 local GetAddOnMetadata = C_AddOns and C_AddOns.GetAddOnMetadata or GetAddOnMetadata
-local VERSION = GetAddOnMetadata(ADDON_NAME, "Version") or "1.0.0"
+local VERSION = GetAddOnMetadata(ADDON_NAME, "Version") or "1.0.1"
 
 local Elib = LibStub and LibStub("Elib-4.0", true)
 if not Elib then
